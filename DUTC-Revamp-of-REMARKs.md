@@ -16,6 +16,12 @@ Plans for DUTC revamp of REMARKs:
    - Desired: any of these should launch the BufferStockTheory page:
       - `https://econ-ark.org/materials/BufferStockTheory` 
       - `https://econ-ark.org/materials/bufferStocktheory` 
+
+# Cleanup
+
+- There are a number of PR's that should be closed and branches that should be deleted
+   - Make an inventory of these and discuss them
+
       - `https://econ-ark.org/materials/BufferstockTheory` 
 
 # Designate a (small) set of repos to be *unpinned*:
